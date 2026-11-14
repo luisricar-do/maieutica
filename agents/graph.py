@@ -42,6 +42,8 @@ class TutorState(TypedDict):
     stagnation_streak: int
     stagnation_source: str
     session_id: str
+    # Sensibilidade pós-defeito (13/11/2026): sem este campo o LangGraph descarta o enunciado em /api/help.
+    problem_statement: str
 
 
 async def router_node(state: TutorState) -> dict:
